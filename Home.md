@@ -1,3 +1,4 @@
+# 硅谷live以太坊智能合约开发课程
 ## 课程信息
 - [课程介绍](https://github.com/linjie-1/guigulive-operation/wiki/%E8%AF%BE%E7%A8%8B%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB)
 - [自我介绍汇总](https://github.com/linjie-1/guigulive-operation/wiki/%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%B1%87%E6%80%BB)
