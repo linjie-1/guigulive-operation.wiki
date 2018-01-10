@@ -1,3 +1,15 @@
-# 硅谷live以太坊智能合约
+# 硅谷live以太坊智能合约开发课程
 
-## [课程信息]()
+## 课程信息
+- [课程介绍](https://github.com/linjie-1/guigulive-operation/wiki/%E8%AF%BE%E7%A8%8B%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB)
+- [自我介绍汇总](https://github.com/linjie-1/guigulive-operation/wiki/%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%B1%87%E6%80%BB)
+- [GitHub交作业流程](https://github.com/linjie-1/guigulive-operation/wiki/%E4%BA%A4%E4%BD%9C%E4%B8%9A%E6%B5%81%E7%A8%8B)
+
+## 课程补充学习笔记
+- [Lesson 1](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-1-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
+
+## [每日优质内容复盘](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98)
+- [2018.1.10](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-2018110)
+- [2018.1.9](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-201819)
+- [2018.1.8](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-201818)
+- [2018.1.7](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-201817)
