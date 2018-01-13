@@ -34,7 +34,7 @@ memory赋值给storage(局部变量): 报错
 storage转为memory: 拷贝  
 memory转为memory: 引用  
 
-## 3. 其他
+## 3. 其他 
 
 ### (1). 函数四种可见性(external、public、internal、private)
 <https://solidity.readthedocs.io/en/develop/contracts.html#visibility-and-getters>  
@@ -44,3 +44,5 @@ memory转为memory: 引用
 
 ### (2). 判断函数调用者身份时可以采用函数修饰符(modifier)的方式  
 <https://solidity.readthedocs.io/en/latest/contracts.html#function-modifiers>
+
+(by 顺达、至诚)
