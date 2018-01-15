@@ -7,7 +7,7 @@
 
 以太坊是一个用来构建区块链APP的平台，是一个platform。两种主流开发语言：
 - Solidity，类JS的语言
-- Serpent，类Python的语言
+- Viper，类Python的语言
 
 ## 分享内容
 
