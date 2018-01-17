@@ -2,7 +2,7 @@
 ## 课程信息
 - [课程介绍](https://github.com/linjie-1/guigulive-operation/wiki/%E8%AF%BE%E7%A8%8B%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB)
 - [自我介绍汇总](https://github.com/linjie-1/guigulive-operation/wiki/%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%B1%87%E6%80%BB)
-- [GitHub交作业流程](https://github.com/linjie-1/guigulive-operation/wiki/%E4%BA%A4%E4%BD%9C%E4%B8%9A%E6%B5%81%E7%A8%8B)
+- [GitHub使用范例](https://github.com/linjie-1/guigulive-operation/wiki/Github%E4%BD%BF%E7%94%A8%E8%8C%83%E4%BE%8B)
 
 ## 课程补充学习笔记
 - [Lesson 1](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-1-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
