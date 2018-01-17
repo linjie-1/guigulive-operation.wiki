@@ -7,7 +7,7 @@
 ## 课程补充学习笔记
 - [Lesson 1](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-1-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
 - [Lesson 2](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-2-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
-
+- [Lesson 3](https://github.com/linjie-1/guigulive-operation/wiki/lesson-3)
 ## 课程知识拓展
 
 - [Ethereum的Merkle拓展](https://github.com/linjie-1/guigulive-operation/wiki/Ethereum%E7%9A%84Merkle%E6%8B%93%E5%B1%95)
