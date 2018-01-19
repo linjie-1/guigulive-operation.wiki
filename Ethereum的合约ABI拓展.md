@@ -37,8 +37,9 @@ ABI的JSON定义参考阅读：
 ![](http://ojtlrnjhy.bkt.clouddn.com/2018-01-03-014042.png)
 
 参考阅读 
+
 [https://github.com/ethereum/wiki/wiki/JSON-RPC#eth_sendtransaction](https://github.com/ethereum/wiki/wiki/JSON-RPC#eth_sendtransaction)
-[https://github.com/ethereum/wiki/wiki/JSON-RPC#eth_sendtransaction](https://github.com/ethereum/wiki/wiki/JSON-RPC#eth_sendtransaction)
+
 
 其中data，如果是对函数调用，即是对函数签名以及参数编码的二进制字段。
 
