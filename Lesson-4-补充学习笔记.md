@@ -14,7 +14,7 @@ testrpc提供了一个方法```evm_increaseTime```，可以用来修改timestamp
 > evm_increaseTime : Jump forward in time. Takes one parameter, which is the amount of time to increase in seconds. Returns the total time adjustment, in seconds.     
 <https://github.com/ethereumjs/testrpc#implemented-methods>
 
-调用方式：
+参考的调用方式：
 ```
 web3.currentProvider.send({jsonrpc: "2.0", method: "evm_increaseTime", params: [11], id: 0});
 ```
