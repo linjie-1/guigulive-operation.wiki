@@ -10,8 +10,8 @@ truffle test with js:
 mocha测试框架:     
 <https://mochajs.org/>   
 timestamp的修改方法:     
-testrpc提供了一个方法evm_increaseTime，可以用来修改timestamp       
-evm_increaseTime : Jump forward in time. Takes one parameter, which is the amount of time to increase in seconds. Returns the total time adjustment, in seconds.     
+testrpc提供了一个方法```evm_increaseTime```，可以用来修改timestamp       
+> evm_increaseTime : Jump forward in time. Takes one parameter, which is the amount of time to increase in seconds. Returns the total time adjustment, in seconds.     
 <https://github.com/ethereumjs/testrpc#implemented-methods>
 
 (by 顺达助教)
