@@ -1,4 +1,4 @@
-# Monero White Paper Introduction by Liu Fanglu Liu
+# Monero White Paper Introduction by Liu Fanglu
 
 > 文字稿整理：夏玮欹 wiki编辑：顺达
 
