@@ -17,7 +17,7 @@ testrpc提供了一个方法```evm_increaseTime```，可以用来修改timestamp
 参考的调用方式：
 ```
 //增加11s
-web3.currentProvider.send({jsonrpc: "2.0", method: "evm_increaseTime", params: [11], id: 0});
+web3.currentProvider.send({jsonrpc: "2.0", method: "evm_increaseTime", params: [11], id: 0})
 ```
 
 ```
