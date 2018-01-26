@@ -1,4 +1,4 @@
-# 硅谷live以太坊智能合约开发课程
+﻿# 硅谷live以太坊智能合约开发课程
 ## 课程信息
 - [课程介绍](https://github.com/linjie-1/guigulive-operation/wiki/%E8%AF%BE%E7%A8%8B%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB)
 - [自我介绍汇总](https://github.com/linjie-1/guigulive-operation/wiki/%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D%E6%B1%87%E6%80%BB)
@@ -26,6 +26,7 @@
 - [第二周：Monero White Paper Introduction by Liu Fanglu](https://github.com/linjie-1/guigulive-operation/wiki/%E7%AC%AC%E4%BA%8C%E5%91%A8Live%EF%BC%9A-Monero-White-Paper-Introduction)
  
 ## [每日优质内容复盘](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98)
+- [2018.1.26](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-2018126)
 - [2018.1.24](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-2018124)
 - [2018.1.23](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-2018123)
 - [2018.1.22](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-2018122)
