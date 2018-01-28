@@ -11,6 +11,7 @@
 - [Lesson 3](https://github.com/linjie-1/guigulive-operation/wiki/lesson-3)
 - [Lesson 4](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-4-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
 - [Lesson 5](https://github.com/linjie-1/guigulive-operation/wiki/lesson-5)
+- [Lesson 6](https://github.com/linjie-1/guigulive-operation/wiki/Lesson-6-%E8%A1%A5%E5%85%85%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
 
 ## 课程知识拓展
 
