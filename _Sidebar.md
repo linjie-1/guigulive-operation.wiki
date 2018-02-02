@@ -15,6 +15,8 @@
 
 - [ENS学习拓展](https://github.com/linjie-1/guigulive-operation/wiki/ENS%E5%AD%A6%E4%B9%A0%E6%8B%93%E5%B1%95)
 
+- [Ethereum交易详解](https://github.com/linjie-1/guigulive-operation/wiki/Ethereum%E4%BA%A4%E6%98%93%E8%AF%A6%E8%A7%A3)
+
 ## [每日优质内容复盘](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98)
 
 - [2018.2.1](https://github.com/linjie-1/guigulive-operation/wiki/%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98#%E6%AF%8F%E6%97%A5%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%A4%8D%E7%9B%98-201821)
